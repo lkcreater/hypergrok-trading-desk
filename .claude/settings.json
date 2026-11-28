@@ -1,0 +1,5 @@
+{
+  "enabledPlugins": {
+    "hypergrok@hypergrok": true
+  }
+}
